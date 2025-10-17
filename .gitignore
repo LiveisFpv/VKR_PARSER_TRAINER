@@ -1,0 +1,7 @@
+.venv
+openalex_clear
+openalex_csv_lean
+openalex_eval
+openalex_graph
+openalex_pairs
+emb_qwen3
