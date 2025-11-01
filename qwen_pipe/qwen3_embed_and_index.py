@@ -1,10 +1,10 @@
 import os, argparse, math, json
-from time import perf_counter
 import numpy as np
 import polars as pl
 import torch
 from tqdm import tqdm
 from transformers import AutoTokenizer, AutoModel, BitsAndBytesConfig
+from peft import PeftModel
 
 MODEL_ID = "Qwen/Qwen3-Embedding-8B"
 
@@ -67,7 +67,7 @@ def save_memmap(path, arr, chunk_rows=8192, desc="Saving"):
 
 # --- main ---------------------------------------------------------------
 
-def get_model(device_map="auto", load_in_4bit=True, dtype=torch.float16):
+def get_model(device_map="auto", load_in_4bit=True, dtype=torch.float16, peft_adapter=None):
     qconf = None
     if load_in_4bit:
         qconf = BitsAndBytesConfig(
@@ -78,7 +78,7 @@ def get_model(device_map="auto", load_in_4bit=True, dtype=torch.float16):
         )
     tok = AutoTokenizer.from_pretrained(MODEL_ID, use_fast=True, trust_remote_code=True)
     tok = ensure_pad_left(tok)
-    model = AutoModel.from_pretrained(
+    base = AutoModel.from_pretrained(
         MODEL_ID,
         trust_remote_code=True,
         device_map=device_map,
@@ -86,7 +86,11 @@ def get_model(device_map="auto", load_in_4bit=True, dtype=torch.float16):
         quantization_config=qconf,
         attn_implementation="sdpa"
     )
-    model.eval()
+    base.eval()
+    model=base
+    if peft_adapter:
+        model = PeftModel.from_pretrained(base, peft_adapter)
+        model.eval()
     return tok, model
 
 
@@ -101,11 +105,12 @@ def main():
     ap.add_argument("--no_4bit", action="store_true")
     ap.add_argument("--limit_en", type=int, default=0)
     ap.add_argument("--limit_ru", type=int, default=0)
+    ap.add_argument("--peft_adapter", default=None, help="Путь к LoRA-адаптеру (папка output_dir)")
     args = ap.parse_args()
 
     os.makedirs(args.outdir, exist_ok=True)
 
-    tokenizer, model = get_model(device_map=args.device_map, load_in_4bit=not args.no_4bit)
+    tokenizer, model = get_model(device_map=args.device_map, load_in_4bit=not args.no_4bit, peft_adapter=args.peft_adapter)
 
     # EN
     en_ids, en_docs = read_corpus(args.en_parquet, "en", limit=args.limit_en)
