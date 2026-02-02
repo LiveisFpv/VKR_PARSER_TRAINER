@@ -3,3 +3,4 @@ emb*
 openalex_*
 pairs
 train_e5
+e5_lora*

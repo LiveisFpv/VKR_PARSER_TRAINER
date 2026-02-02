@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="680" viewBox="0 0 980 680">
+<rect x="0" y="0" width="100%" height="100%" fill="white"/>
+<text x="490.0" y="20" text-anchor="middle" font-family="Arial" font-size="16">Citation weight influence (MRR@10)</text>
+<rect x="40" y="50" width="420" height="280" fill="none" stroke="#cccccc"/>
+<line x1="95" y1="285" x2="445" y2="285" stroke="#000"/>
+<line x1="95" y1="75" x2="95" y2="285" stroke="#000"/>
+<line x1="95.0" y1="285" x2="95.0" y2="289" stroke="#000"/>
+<text x="95.0" y="303" text-anchor="middle" font-family="Arial" font-size="10">0</text>
+<line x1="91" y1="285.0" x2="95" y2="285.0" stroke="#000"/>
+<text x="87" y="288.0" text-anchor="end" font-family="Arial" font-size="10">0.352</text>
+<line x1="165.0" y1="285" x2="165.0" y2="289" stroke="#000"/>
+<text x="165.0" y="303" text-anchor="middle" font-family="Arial" font-size="10">0.08</text>
+<line x1="91" y1="243.0" x2="95" y2="243.0" stroke="#000"/>
+<text x="87" y="246.0" text-anchor="end" font-family="Arial" font-size="10">0.385</text>
+<line x1="235.0" y1="285" x2="235.0" y2="289" stroke="#000"/>
+<text x="235.0" y="303" text-anchor="middle" font-family="Arial" font-size="10">0.16</text>
+<line x1="91" y1="201.0" x2="95" y2="201.0" stroke="#000"/>
+<text x="87" y="204.0" text-anchor="end" font-family="Arial" font-size="10">0.418</text>
+<line x1="305.0" y1="285" x2="305.0" y2="289" stroke="#000"/>
+<text x="305.0" y="303" text-anchor="middle" font-family="Arial" font-size="10">0.24</text>
+<line x1="91" y1="159.0" x2="95" y2="159.0" stroke="#000"/>
+<text x="87" y="162.0" text-anchor="end" font-family="Arial" font-size="10">0.451</text>
+<line x1="375.0" y1="285" x2="375.0" y2="289" stroke="#000"/>
+<text x="375.0" y="303" text-anchor="middle" font-family="Arial" font-size="10">0.32</text>
+<line x1="91" y1="117.0" x2="95" y2="117.0" stroke="#000"/>
+<text x="87" y="120.0" text-anchor="end" font-family="Arial" font-size="10">0.484</text>
+<line x1="445.0" y1="285" x2="445.0" y2="289" stroke="#000"/>
+<text x="445.0" y="303" text-anchor="middle" font-family="Arial" font-size="10">0.4</text>
+<line x1="91" y1="75.0" x2="95" y2="75.0" stroke="#000"/>
+<text x="87" y="78.0" text-anchor="end" font-family="Arial" font-size="10">0.517</text>
+<text x="250.0" y="320" text-anchor="middle" font-family="Arial" font-size="12">in1 weight</text>
+<text x="50" y="67" font-family="Arial" font-size="12">IN1</text>
+<text x="52" y="190.0" text-anchor="middle" font-family="Arial" font-size="12" transform="rotate(-90 52,190.0)">MRR@10</text>
+<polyline points="95.0,264.6 95.0,264.6 138.8,238.5 147.5,236.2 182.5,217.8 226.2,195.0 270.0,162.7 313.8,144.6 357.5,122.3 401.2,100.2 445.0,84.5" fill="none" stroke="#1f77b4" stroke-width="2"/>
+<circle cx="95.0" cy="264.6" r="3" fill="#1f77b4"/>
+<circle cx="95.0" cy="264.6" r="3" fill="#1f77b4"/>
+<circle cx="138.8" cy="238.5" r="3" fill="#1f77b4"/>
+<circle cx="147.5" cy="236.2" r="3" fill="#1f77b4"/>
+<circle cx="182.5" cy="217.8" r="3" fill="#1f77b4"/>
+<circle cx="226.2" cy="195.0" r="3" fill="#1f77b4"/>
+<circle cx="270.0" cy="162.7" r="3" fill="#1f77b4"/>
+<circle cx="313.8" cy="144.6" r="3" fill="#1f77b4"/>
+<circle cx="357.5" cy="122.3" r="3" fill="#1f77b4"/>
+<circle cx="401.2" cy="100.2" r="3" fill="#1f77b4"/>
+<circle cx="445.0" cy="84.5" r="3" fill="#1f77b4"/>
+<rect x="520" y="50" width="420" height="280" fill="none" stroke="#cccccc"/>
+<line x1="575" y1="285" x2="925" y2="285" stroke="#000"/>
+<line x1="575" y1="75" x2="575" y2="285" stroke="#000"/>
+<line x1="575.0" y1="285" x2="575.0" y2="289" stroke="#000"/>
+<text x="575.0" y="303" text-anchor="middle" font-family="Arial" font-size="10">0</text>
+<line x1="571" y1="285.0" x2="575" y2="285.0" stroke="#000"/>
+<text x="567" y="288.0" text-anchor="end" font-family="Arial" font-size="10">0.352</text>
+<line x1="645.0" y1="285" x2="645.0" y2="289" stroke="#000"/>
+<text x="645.0" y="303" text-anchor="middle" font-family="Arial" font-size="10">0.04</text>
+<line x1="571" y1="243.0" x2="575" y2="243.0" stroke="#000"/>
+<text x="567" y="246.0" text-anchor="end" font-family="Arial" font-size="10">0.385</text>
+<line x1="715.0" y1="285" x2="715.0" y2="289" stroke="#000"/>
+<text x="715.0" y="303" text-anchor="middle" font-family="Arial" font-size="10">0.08</text>
+<line x1="571" y1="201.0" x2="575" y2="201.0" stroke="#000"/>
+<text x="567" y="204.0" text-anchor="end" font-family="Arial" font-size="10">0.418</text>
+<line x1="785.0" y1="285" x2="785.0" y2="289" stroke="#000"/>
+<text x="785.0" y="303" text-anchor="middle" font-family="Arial" font-size="10">0.12</text>
+<line x1="571" y1="159.0" x2="575" y2="159.0" stroke="#000"/>
+<text x="567" y="162.0" text-anchor="end" font-family="Arial" font-size="10">0.451</text>
+<line x1="855.0" y1="285" x2="855.0" y2="289" stroke="#000"/>
+<text x="855.0" y="303" text-anchor="middle" font-family="Arial" font-size="10">0.16</text>
+<line x1="571" y1="117.0" x2="575" y2="117.0" stroke="#000"/>
+<text x="567" y="120.0" text-anchor="end" font-family="Arial" font-size="10">0.484</text>
+<line x1="925.0" y1="285" x2="925.0" y2="289" stroke="#000"/>
+<text x="925.0" y="303" text-anchor="middle" font-family="Arial" font-size="10">0.2</text>
+<line x1="571" y1="75.0" x2="575" y2="75.0" stroke="#000"/>
+<text x="567" y="78.0" text-anchor="end" font-family="Arial" font-size="10">0.517</text>
+<text x="730.0" y="320" text-anchor="middle" font-family="Arial" font-size="12">out1 weight</text>
+<text x="530" y="67" font-family="Arial" font-size="12">OUT1</text>
+<polyline points="575.0,264.6 575.0,264.6 662.5,234.4 750.0,208.4 837.5,178.6 925.0,151.4" fill="none" stroke="#ff7f0e" stroke-width="2"/>
+<circle cx="575.0" cy="264.6" r="3" fill="#ff7f0e"/>
+<circle cx="575.0" cy="264.6" r="3" fill="#ff7f0e"/>
+<circle cx="662.5" cy="234.4" r="3" fill="#ff7f0e"/>
+<circle cx="750.0" cy="208.4" r="3" fill="#ff7f0e"/>
+<circle cx="837.5" cy="178.6" r="3" fill="#ff7f0e"/>
+<circle cx="925.0" cy="151.4" r="3" fill="#ff7f0e"/>
+<rect x="40" y="390" width="420" height="280" fill="none" stroke="#cccccc"/>
+<line x1="95" y1="625" x2="445" y2="625" stroke="#000"/>
+<line x1="95" y1="415" x2="95" y2="625" stroke="#000"/>
+<line x1="95.0" y1="625" x2="95.0" y2="629" stroke="#000"/>
+<text x="95.0" y="643" text-anchor="middle" font-family="Arial" font-size="10">0</text>
+<line x1="91" y1="625.0" x2="95" y2="625.0" stroke="#000"/>
+<text x="87" y="628.0" text-anchor="end" font-family="Arial" font-size="10">0.352</text>
+<line x1="165.0" y1="625" x2="165.0" y2="629" stroke="#000"/>
+<text x="165.0" y="643" text-anchor="middle" font-family="Arial" font-size="10">0.02</text>
+<line x1="91" y1="583.0" x2="95" y2="583.0" stroke="#000"/>
+<text x="87" y="586.0" text-anchor="end" font-family="Arial" font-size="10">0.385</text>
+<line x1="235.0" y1="625" x2="235.0" y2="629" stroke="#000"/>
+<text x="235.0" y="643" text-anchor="middle" font-family="Arial" font-size="10">0.04</text>
+<line x1="91" y1="541.0" x2="95" y2="541.0" stroke="#000"/>
+<text x="87" y="544.0" text-anchor="end" font-family="Arial" font-size="10">0.418</text>
+<line x1="305.0" y1="625" x2="305.0" y2="629" stroke="#000"/>
+<text x="305.0" y="643" text-anchor="middle" font-family="Arial" font-size="10">0.06</text>
+<line x1="91" y1="499.0" x2="95" y2="499.0" stroke="#000"/>
+<text x="87" y="502.0" text-anchor="end" font-family="Arial" font-size="10">0.451</text>
+<line x1="375.0" y1="625" x2="375.0" y2="629" stroke="#000"/>
+<text x="375.0" y="643" text-anchor="middle" font-family="Arial" font-size="10">0.08</text>
+<line x1="91" y1="457.0" x2="95" y2="457.0" stroke="#000"/>
+<text x="87" y="460.0" text-anchor="end" font-family="Arial" font-size="10">0.484</text>
+<line x1="445.0" y1="625" x2="445.0" y2="629" stroke="#000"/>
+<text x="445.0" y="643" text-anchor="middle" font-family="Arial" font-size="10">0.1</text>
+<line x1="91" y1="415.0" x2="95" y2="415.0" stroke="#000"/>
+<text x="87" y="418.0" text-anchor="end" font-family="Arial" font-size="10">0.517</text>
+<text x="250.0" y="660" text-anchor="middle" font-family="Arial" font-size="12">in2 weight</text>
+<text x="50" y="407" font-family="Arial" font-size="12">IN2</text>
+<text x="52" y="530.0" text-anchor="middle" font-family="Arial" font-size="12" transform="rotate(-90 52,530.0)">MRR@10</text>
+<polyline points="95.0,604.6 95.0,604.6 130.0,600.2 130.0,600.2 165.0,599.5 182.5,601.3 182.5,601.3 200.0,601.9 235.0,600.7 270.0,604.1 357.5,604.8 445.0,607.0" fill="none" stroke="#2ca02c" stroke-width="2"/>
+<circle cx="95.0" cy="604.6" r="3" fill="#2ca02c"/>
+<circle cx="95.0" cy="604.6" r="3" fill="#2ca02c"/>
+<circle cx="130.0" cy="600.2" r="3" fill="#2ca02c"/>
+<circle cx="130.0" cy="600.2" r="3" fill="#2ca02c"/>
+<circle cx="165.0" cy="599.5" r="3" fill="#2ca02c"/>
+<circle cx="182.5" cy="601.3" r="3" fill="#2ca02c"/>
+<circle cx="182.5" cy="601.3" r="3" fill="#2ca02c"/>
+<circle cx="200.0" cy="601.9" r="3" fill="#2ca02c"/>
+<circle cx="235.0" cy="600.7" r="3" fill="#2ca02c"/>
+<circle cx="270.0" cy="604.1" r="3" fill="#2ca02c"/>
+<circle cx="357.5" cy="604.8" r="3" fill="#2ca02c"/>
+<circle cx="445.0" cy="607.0" r="3" fill="#2ca02c"/>
+<rect x="520" y="390" width="420" height="280" fill="none" stroke="#cccccc"/>
+<line x1="575" y1="625" x2="925" y2="625" stroke="#000"/>
+<line x1="575" y1="415" x2="575" y2="625" stroke="#000"/>
+<line x1="575.0" y1="625" x2="575.0" y2="629" stroke="#000"/>
+<text x="575.0" y="643" text-anchor="middle" font-family="Arial" font-size="10">-0.03</text>
+<line x1="571" y1="625.0" x2="575" y2="625.0" stroke="#000"/>
+<text x="567" y="628.0" text-anchor="end" font-family="Arial" font-size="10">0.352</text>
+<line x1="645.0" y1="625" x2="645.0" y2="629" stroke="#000"/>
+<text x="645.0" y="643" text-anchor="middle" font-family="Arial" font-size="10">-0.014</text>
+<line x1="571" y1="583.0" x2="575" y2="583.0" stroke="#000"/>
+<text x="567" y="586.0" text-anchor="end" font-family="Arial" font-size="10">0.385</text>
+<line x1="715.0" y1="625" x2="715.0" y2="629" stroke="#000"/>
+<text x="715.0" y="643" text-anchor="middle" font-family="Arial" font-size="10">0.002</text>
+<line x1="571" y1="541.0" x2="575" y2="541.0" stroke="#000"/>
+<text x="567" y="544.0" text-anchor="end" font-family="Arial" font-size="10">0.418</text>
+<line x1="785.0" y1="625" x2="785.0" y2="629" stroke="#000"/>
+<text x="785.0" y="643" text-anchor="middle" font-family="Arial" font-size="10">0.018</text>
+<line x1="571" y1="499.0" x2="575" y2="499.0" stroke="#000"/>
+<text x="567" y="502.0" text-anchor="end" font-family="Arial" font-size="10">0.451</text>
+<line x1="855.0" y1="625" x2="855.0" y2="629" stroke="#000"/>
+<text x="855.0" y="643" text-anchor="middle" font-family="Arial" font-size="10">0.034</text>
+<line x1="571" y1="457.0" x2="575" y2="457.0" stroke="#000"/>
+<text x="567" y="460.0" text-anchor="end" font-family="Arial" font-size="10">0.484</text>
+<line x1="925.0" y1="625" x2="925.0" y2="629" stroke="#000"/>
+<text x="925.0" y="643" text-anchor="middle" font-family="Arial" font-size="10">0.05</text>
+<line x1="571" y1="415.0" x2="575" y2="415.0" stroke="#000"/>
+<text x="567" y="418.0" text-anchor="end" font-family="Arial" font-size="10">0.517</text>
+<text x="730.0" y="660" text-anchor="middle" font-family="Arial" font-size="12">out2 weight</text>
+<text x="530" y="407" font-family="Arial" font-size="12">OUT2</text>
+<polyline points="575.0,615.5 618.8,610.3 662.5,606.7 706.2,604.6 706.2,604.6 728.1,600.5 750.0,599.7 750.0,599.7 793.8,595.8 837.5,596.4 925.0,595.8" fill="none" stroke="#d62728" stroke-width="2"/>
+<circle cx="575.0" cy="615.5" r="3" fill="#d62728"/>
+<circle cx="618.8" cy="610.3" r="3" fill="#d62728"/>
+<circle cx="662.5" cy="606.7" r="3" fill="#d62728"/>
+<circle cx="706.2" cy="604.6" r="3" fill="#d62728"/>
+<circle cx="706.2" cy="604.6" r="3" fill="#d62728"/>
+<circle cx="728.1" cy="600.5" r="3" fill="#d62728"/>
+<circle cx="750.0" cy="599.7" r="3" fill="#d62728"/>
+<circle cx="750.0" cy="599.7" r="3" fill="#d62728"/>
+<circle cx="793.8" cy="595.8" r="3" fill="#d62728"/>
+<circle cx="837.5" cy="596.4" r="3" fill="#d62728"/>
+<circle cx="925.0" cy="595.8" r="3" fill="#d62728"/>
+</svg>
